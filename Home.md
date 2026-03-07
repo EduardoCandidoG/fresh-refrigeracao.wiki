@@ -18,20 +18,20 @@ Esse tipo de controle pode gerar diversos problemas, como perda de informações
 
 Diante dessa realidade, surgiu a ideia de desenvolver o sistema Fresh, com o objetivo de oferecer uma solução simples e acessível para auxiliar profissionais da área de refrigeração a gerenciar seus clientes, serviços e agendamentos de forma mais organizada e eficiente.
 
+### **Tela Inicial**
 ![Tela Inicial](https://github.com/EduardoCandidoG/fresh-refrigeracao/blob/main/imagens/PgInicial.png)
-Tela Inicial
 
+### **Tela Clientes**
 ![Tela Clientes](https://github.com/EduardoCandidoG/fresh-refrigeracao/blob/main/imagens/Clientes.png)
-Tela Clientes
 
+### **Tela Serviços**
 ![Tela Serviços](https://github.com/EduardoCandidoG/fresh-refrigeracao/blob/main/imagens/Servicos.png)
-Tela Serviços
 
+### **Tela Agendar**
 ![Tela Agendar](https://github.com/EduardoCandidoG/fresh-refrigeracao/blob/main/imagens/Agendar.png)
-Tela Agendar
 
+### **Tela Agendamentos**
 ![Tela Agendamentos](https://github.com/EduardoCandidoG/fresh-refrigeracao/blob/main/imagens/Agendamentos.png)
-Tela Agendamentos
 
+### **Logo**
 ![Logo](https://github.com/EduardoCandidoG/fresh-refrigeracao/blob/main/imagens/Logo.png)
-Logo

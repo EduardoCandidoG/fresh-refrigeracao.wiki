@@ -18,7 +18,7 @@ Esse tipo de controle pode gerar diversos problemas, como perda de informações
 
 Diante dessa realidade, surgiu a ideia de desenvolver o sistema Fresh, com o objetivo de oferecer uma solução simples e acessível para auxiliar profissionais da área de refrigeração a gerenciar seus clientes, serviços e agendamentos de forma mais organizada e eficiente.
 
-![Tela Inicial](imagens/PgInicial.png)
+![Tela Inicial](https://github.com/EduardoCandidoG/fresh-refrigeracao/blob/main/imagens/PgInicial.png)
 
 [Tela Clientes](imagens/Clientes.png)
 

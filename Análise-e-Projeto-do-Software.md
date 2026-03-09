@@ -191,6 +191,8 @@ O sistema foi desenvolvido seguindo princípios de programação orientada a obj
 **Encapsulamento**
 
 * Os atributos das classes são privados e acessados por métodos.
+<img width="450" height="435" alt="image" src="https://github.com/user-attachments/assets/a9a5d849-b45d-444a-9189-babfce4d1cc4" />
+
 
 **Separação de responsabilidades**
 

@@ -212,7 +212,7 @@ O sistema foi desenvolvido seguindo princípios de programação orientada a obj
 * O uso do framework Spring Boot permite reutilizar funcionalidades através de componentes como repositórios e serviços.
 <img width="444" height="33" alt="image" src="https://github.com/user-attachments/assets/c3e351f5-38f5-42da-8568-fd1a6b27e257" />
 
-Graças ao JpaRepository, o sistema já possui automaticamente métodos como:
+Com o JpaRepository, o sistema possui automaticamente métodos como:
 
 clienteRepository.save(cliente);
 

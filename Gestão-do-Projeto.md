@@ -30,11 +30,13 @@ Total de sprints: 4
 <img width="1117" height="500" alt="image" src="https://github.com/user-attachments/assets/d2c6f56e-c6cd-406b-a7b3-eec3deab2f78" />
 
 
-Total de subtasks: 65
+
 
 Data de início do projeto (Kick-off): 19/12/2025
 
 Total de histórias implementadas: 9
+
+Total de subtasks: 65
 
 Ferramenta de gestão: Jira
 

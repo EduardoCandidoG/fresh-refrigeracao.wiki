@@ -1,15 +1,15 @@
 ## Histórias do Projeto
 
 O projeto foi criado com base em 9 histórias, sendo elas:
-* Como usuário, quero cadastrar clientes 
-* Como usuário, quero listar clientes 
-* Como usuário, quero cadastrar serviços 
-* Como usuário, quero gerar um orçamento 
-* Como usuário, quero aprovar um orçamento 
-* Como usuário, quero agendar um serviço 
-* Como usuário, quero visualizar a agenda do dia 
-* Como usuário, quero marcar um serviço como concluído 
-* Como usuário, quero editar ou cancelar um agendamento
+* Como usuário, quero cadastrar clientes. (**Entregue**)
+* Como usuário, quero listar clientes. (**Entregue**)
+* Como usuário, quero cadastrar serviços. (**Entregue**)
+* Como usuário, quero gerar um orçamento. (**Entregue**)
+* Como usuário, quero aprovar um orçamento. (**Entregue**)
+* Como usuário, quero agendar um serviço. (**Entregue**)
+* Como usuário, quero visualizar a agenda do dia. (**Entregue**)
+* Como usuário, quero marcar um serviço como concluído. (**Entregue**)
+* Como usuário, quero editar ou cancelar um agendamento. (**Entregue**)
 
 ## Requisitos não funcionais
 

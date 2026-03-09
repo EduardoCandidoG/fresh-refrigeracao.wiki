@@ -204,6 +204,9 @@ O sistema foi desenvolvido seguindo princípios de programação orientada a obj
 
 * Repository → acessa banco de dados
 
+<img width="345" height="267" alt="image" src="https://github.com/user-attachments/assets/42971fb5-9e45-4654-905b-8519637af75a" />
+
+
 **Reutilização de código**
 
 * O uso do framework Spring Boot permite reutilizar funcionalidades através de componentes como repositórios e serviços.
